@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f4f6f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    a{
+        color: aliceblue;
+        text-decoration: none;
+    }
+
+    .portfolio {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      max-width: 900px;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .portfolio-details {
+      flex: 1;
+      padding: 30px;
+    }
+
+    .portfolio-details h1 {
+      font-size: 2rem;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .portfolio-details h2 {
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #777;
+      margin-bottom: 20px;
+    }
+
+    .portfolio-details p {
+      font-size: 1rem;
+      color: #555;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .portfolio-details ul {
+      list-style: none;
+      margin-bottom: 20px;
+    }
+
+    .portfolio-details ul li {
+      margin: 8px 0;
+      color: #444;
+    }
+
+    .portfolio-details button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      background: #007bff;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .portfolio-details button:hover {
+      background: #0056b3;
+    }
+
+    .portfolio-img {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f9fafc;
+      padding: 20px;
+      
+    }
+
+    .portfolio-img img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 20px;
+      object-fit: cover;
+      box-shadow: 9px 8px 14px rgb(35, 34, 34);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .portfolio {
+        flex-direction: column-reverse;
+        text-align: center;
+      }
+
+      .portfolio-details {
+        padding: 20px;
+      }
+
+      .portfolio-img img {
+        max-width: 200px;
+        box-shadow: 3px 5px 5px rgb(27, 24, 24);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="portfolio">
+    <!-- Left Side -->
+    <div class="portfolio-details">
+      <h1>Hi, I'm <i>Ashutosh Pandey</i></h1>
+      <h2>1st Year Engineering Student</h2>
+      <p>
+        I’m passionate about technology, coding, and innovation.  
+        Currently learning the fundamentals of engineering and exploring 
+        programming in Python, C, and web development.
+      </p>
+
+      <ul>
+        <li>🎓 College: Shree Dadaji Institute of Technology</li>
+        <li>💻 Interests: Coding, AI</li>
+        <li>📚 Skills: C, Python, HTML, CSS, JS</li>
+      </ul>
+
+      <button><a href="portfol.html">explore</a></button>
+    </div>
+
+    <!-- Right Side -->
+    <div class="portfolio-img">
+      <img src="ashuPort.jpeg" alt="Student Photo" height="350px">
+    </div>
+  </div>
+
+</body>
+</html>

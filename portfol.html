@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      display: flex;
+      background: #f5f7fa;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 250px;
+      background: #111d2f;
+      color: white;
+      min-height: 100vh;
+      padding: 20px;
+      position: fixed;
+      left: 0;
+      top: 0;
+    }
+
+    .sidebar img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 15px;
+      object-fit: cover;
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      margin-top: 20px;
+    }
+
+    .sidebar ul li {
+      margin: 15px 0;
+    }
+
+    .sidebar ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .sidebar ul li a:hover {
+      color: #00aaff;
+    }
+
+    /* Content */
+    .content {
+      margin-left: 260px;
+      padding: 30px;
+      flex: 1;
+    }
+
+    section {
+      margin-bottom: 50px;
+    }
+
+
+
+    h1, h2 {
+      color: #272121;
+      margin-bottom: 10px;
+      text-shadow: 3px 2px 5px rgb(67, 64, 64);
+    }
+
+    p {
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    /* Skills */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .skill {
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+
+    .skill-name {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .progress {
+      background: #e0e0e0;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .progress-bar {
+      height: 10px;
+      background: #007bff;
+      width: 0;
+      transition: width 1s ease;
+    }
+
+    /* Contact */
+    .contact {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .contact-info {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+
+    .contact-form input, 
+    .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .contact-form button {
+      background: #007bff;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact-form button:hover {
+      background: #0056b3;
+    }
+
+    /* Responsive */
+    @media(max-width: 768px) {
+      .sidebar {
+        width: 200px;
+      }
+      .content {
+        margin-left: 210px;
+      }
+    }
+
+    @media(max-width: 576px) {
+      body {
+        flex-direction: column;
+      }
+      .sidebar {
+        width: 100%;
+        position: relative;
+        min-height: auto;
+        text-align: center;
+      }
+      .content {
+        margin-left: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <img src="ashuPort.jpeg" alt="Student Photo">
+    <h2 style="color:#f5f7fa">Ashutosh pandey</h2>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Main Content -->
+  <div class="content">
+
+    <section id="about">
+      <h1>About Me</h1>
+      <p>Hello! I’m a 1st-year Computer Science Engineering student passionate about coding, web development, and exploring new technologies.</p>
+    </section>
+
+    <section id="education">
+      <h1>Education</h1>
+      <h2>B.Tech in Computer Science</h2>
+      <p>2025 - 2029<br>Shri Dadaji Institute of Technology and Science, Khandwa</p>
+    </section>
+
+    <section id="skills">
+      <h1>Skills</h1>
+      <div class="skills">
+        <div class="skill">
+          <div class="skill-name">JavaScript</div>
+          <div class="progress"><div class="progress-bar" data-value="60"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">Python</div>
+          <div class="progress"><div class="progress-bar" data-value="40"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">React</div>
+          <div class="progress"><div class="progress-bar" data-value="50"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">WordPress</div>
+          <div class="progress"><div class="progress-bar" data-value="60"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">Canva</div>
+          <div class="progress"><div class="progress-bar" data-value="70"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h1>Projects</h1>
+      <p>Coming soon...</p>
+    </section>
+
+    <section id="contact">
+      <h1>Contact</h1>
+      <div class="contact">
+        <div class="contact-info">
+          <p><strong>Location:</strong> ganesh talai Ward no. 2, Khandwa</p>
+          <p><strong>Email:</strong> pandey.911ashu@gmail.com</p>
+          <p><strong>Call:</strong> +91 8817019580</p>
+          <p><strong>Insta:</strong> ashu.ey_</p>
+        </div>
+
+        <div class="contact-form">
+          <input type="text" placeholder="Your Name">
+          <input type="email" placeholder="Your Email">
+          <input type="text" placeholder="Subject">
+          <textarea placeholder="Message" rows="5"></textarea>
+          <button>Send Message</button>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    // Animate progress bars
+    window.addEventListener("scroll", () => {
+      document.querySelectorAll(".progress-bar").forEach(bar => {
+        const value = bar.getAttribute("data-value");
+        if (bar.getBoundingClientRect().top < window.innerHeight - 50) {
+          bar.style.width = value + "%";
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
